@@ -78,7 +78,6 @@ async function displayActivityInfo() {
         //---------= Display activity image
         const img = document.getElementById("activityImage");
 
-        console.log("Activity image URL:", activity.imageURL);
         img.src = activity.imageURL;
         img.alt = `${activity.name} image`;
 
@@ -109,8 +108,6 @@ async function displayExpectations() {
         }
 
         const activity = activitySnap.data();
-        console.log("Firebase activity name:", activity.name);
-        console.log("Custom expectations:", expectations[activity.name]);
 
         // Use this activity's text, and fill any missing parts with the defaults
         const info = {
