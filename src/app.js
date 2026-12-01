@@ -1,19 +1,8 @@
-import 'bootstrap/dist/css/bootstrap.min.css';
-import 'bootstrap';
+// src/app.js
+// Global imports shared by every page: Bootstrap (CSS + JS), Bootstrap Icons,
+// and our own stylesheet. style.css comes last so it can override Bootstrap.
+
+import "bootstrap/dist/css/bootstrap.min.css";
+import "bootstrap";
 import "bootstrap-icons/font/bootstrap-icons.css";
 import "./styles/style.css";
-
-//--------------------------------------------------------------
-// If you have custom global styles, import them as well:
-//--------------------------------------------------------------
-import '/src/styles/style.css';
-
-//--------------------------------------------------------------
-// Custom global JS code (shared with all pages)can go here.
-//--------------------------------------------------------------
-
-// This is an example function. Replace it with your own logic.
-function sayHello() {
-  // TODO: implement your logic here
-}
-document.addEventListener('DOMContentLoaded', sayHello);

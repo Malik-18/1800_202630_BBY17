@@ -12,9 +12,7 @@ export default defineConfig({
                 login:    resolve(__dirname, "login.html"),
                 main:     resolve(__dirname, "main.html"),
                 discover:  resolve(__dirname, "discover.html"),
-                addActivities: resolve(__dirname, "addActivities.html"),
                 activity:  resolve(__dirname, "activity.html"),
-                shareExperience:  resolve(__dirname, "shareExperience.html"),
                 settings:  resolve(__dirname, "settings.html"),
                 savedActivities:  resolve(__dirname, "savedActivities.html"),
                 profile:  resolve(__dirname, "profile.html")
