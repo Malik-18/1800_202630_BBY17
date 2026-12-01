@@ -106,36 +106,32 @@ Once the application is running:
 
 1800_202630_BBY17/
 ├── public/
-│   └── images/                 # Activity images and website assets
+│   └── images/                  # Activity images and website assets
 │
 ├── src/
 │   ├── components/
-│   │   ├── bottom-navbar.js    # Bottom navigation
-│   │   └── site-navbar.js      # Shared navigation bar
-│   │   
+│   │   └── bottom-navbar.js     # Bottom navigation bar
 │   │
 │   ├── styles/
-│   │   └── style.css           # Website styling
+│   │   ├── dark-mode.css        # Dark mode fixes for Bootstrap classes
+│   │   └── style.css            # Website styling and colour palette
 │   │
-│   ├── activitiesData.js       # Activity data
-│   ├── activity.js             # Activity details
-│   ├── app.js                  # Application logic
-│   ├── discover.js             # Searching Activities
-│   ├── authentication.js       # Authentication functions
-│   ├── expectationsData.js     # Activity-specific beginner information
-│   ├── firebaseConfig.js       # Firebase configuration
-│   ├── headerAvatar.js         # User avatar
-│   ├── loginSignup.js          # Login and signup
-│   ├── main.js                 # Main page functionality
-│   ├── navbar.js               # Navigation functionality
-│   ├── profile.js              # User profile
-│   ├── savedActivities.js      # Saved and completed activities
-│   ├── seedActivities.js       # Activity database setup
-│   ├── settings.js             # User settings
-│   └── theme.js                # Theme functionality
+│   ├── activitiesData.js        # Activity data
+│   ├── activity.js              # Activity details, reviews, and First Timers
+│   ├── app.js                   # Global imports (Bootstrap, icons, styles)
+│   ├── authentication.js        # Authentication functions
+│   ├── discover.js              # Searching and filtering activities
+│   ├── expectationsData.js      # Activity-specific beginner information
+│   ├── firebaseConfig.js        # Firebase configuration
+│   ├── headerAvatar.js          # User avatar in the header
+│   ├── loginSignup.js           # Login and signup
+│   ├── main.js                  # Home page functionality
+│   ├── profile.js               # User profile
+│   ├── savedActivities.js       # Saved and completed activities
+│   ├── settings.js              # User settings
+│   └── theme.js                 # Dark mode theme functionality
 │
 ├── activity.html
-├── addactivities.html
 ├── discover.html
 ├── index.html
 ├── login.html
@@ -143,13 +139,15 @@ Once the application is running:
 ├── profile.html
 ├── savedActivities.html
 ├── settings.html
-├── skeleton.html
 │
-├── .env_template              # Environment variable template
+├── .env_template                # Environment variable template
+├── .firebaserc                  # Firebase project link
 ├── .gitignore
-├── package.json               # Project dependencies and scripts
+├── firebase.json                # Firebase Hosting configuration
+├── package.json                 # Project dependencies and scripts
 ├── package-lock.json
-└── README.md                  # Project documentation
+├── README.md                    # Project documentation
+└── vite.config.js               # Vite multi-page build configuration
 ```
 ---
 
